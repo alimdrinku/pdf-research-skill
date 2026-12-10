@@ -1,0 +1,15 @@
+{
+  "name": "pdf-research-skill",
+  "version": "1.0.0",
+  "description": "Read and analyze academic PDFs for research purposes.",
+  "author": "Open Source",
+  "entry_point": "scripts/extract_pdf.py",
+  "supported_tasks": [
+    "pdf-reading",
+    "research-analysis",
+    "literature-review",
+    "methodology-analysis",
+    "paper-review",
+    "research-gap-detection"
+  ]
+}
